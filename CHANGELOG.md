@@ -1,7 +1,7 @@
 ---
 copyright:
   years: 2020-2026
-lastupdated: "2026-11-04"
+lastupdated: "2026-12-15"
 ---
 
 # Change Log
@@ -10,6 +10,12 @@ Notable changes recorded here.
 This project adheres to [Semantic Versioning](http://semver.org/).
 
 ## v-next
+
+## v0.16.4
+
+Release: 2026-12-15
+
+- Dependency updates
 
 ## v0.16.3
 
