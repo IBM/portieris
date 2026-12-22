@@ -84,6 +84,8 @@ github.com/fsnotify/fsnotify v1.10.1 h1:b0/UzAf9yR5rhf3RPm9gf3ehBPpf0oZKIjtpKrx5
 github.com/fsnotify/fsnotify v1.10.1/go.mod h1:TLheqan6HD6GBK6PrDWyDPBaEV8LspOxvPSjC+bVfgo=
 github.com/fxamacker/cbor/v2 v2.9.2 h1:X4Ksno9+x3cz0TZv69ec1hxP/+tymuR8PXQJyDwfh78=
 github.com/fxamacker/cbor/v2 v2.9.2/go.mod h1:vM4b+DJCtHn+zz7h3FFp/hDAI9WNWCsZj23V5ytsSxQ=
+github.com/fxamacker/cbor/v2 v2.9.4 h1:xwjVlxEMR3S605oUlgBjKLTTeGFciYPGYCtF/35LKGo=
+github.com/fxamacker/cbor/v2 v2.9.4/go.mod h1:vM4b+DJCtHn+zz7h3FFp/hDAI9WNWCsZj23V5ytsSxQ=
 github.com/gabriel-vasile/mimetype v1.4.15 h1:05iP/CYtZ/w455R/KZM6rZ5ieAdh99UPtd+d3YzLmaI=
 github.com/gabriel-vasile/mimetype v1.4.15/go.mod h1:azpTcoLcDZRNgFou5j+APrqQx9HqVPWa6ijYQIIVswQ=
 github.com/go-kit/kit v0.8.0/go.mod h1:xBxKIO96dXMWWy0MnWVtmwkA9/13aqxPnvrjFYMA2as=
@@ -488,6 +490,8 @@ gopkg.in/yaml.v3 v3.0.1 h1:fxVm/GzAzEWqLHuvctI91KS9hhNmmWOoWu0XTYJS7CA=
 gopkg.in/yaml.v3 v3.0.1/go.mod h1:K4uyk7z7BCEPqu6E+C64Yfv1cQ7kz7rIZviUmN+EgEM=
 k8s.io/api v0.37.4 h1:nsUhFkIZbo2sAv1lssWDFpB340LFBkdHbYrkvDBTD50=
 k8s.io/api v0.37.4/go.mod h1:9pfOu8zQ0AkAGy8FFp3cileSGRUrrcuwgq3Rrt6kZUU=
+k8s.io/api v0.38.0 h1:fExTVbaCwiszifvdBkSVSkuiri3Hz8bxy4oQMmJ1hRo=
+k8s.io/api v0.38.0/go.mod h1:FzBNoo1IE++8HRlmrFmpjJfnMx8BbAQnOu4VfBGkrjI=
 k8s.io/apiextensions-apiserver v0.37.4 h1:hEf2Z3uoEycl6g+eSRmh9cx+z+S71HSVfzQRmgko48c=
 k8s.io/apiextensions-apiserver v0.37.4/go.mod h1:T/3jtmcTvJ+6GcWYaTteqrV52BxFQNtd9mvXAifOvXo=
 k8s.io/apimachinery v0.37.4 h1:3Rljh1RoRMWTDya7/vk7vK/7zlpatNpppTJxqktk6gs=
