@@ -92,7 +92,7 @@ func (c Client) CheckAuthRequired(notaryURL string, img *image.Reference) (*Auth
 	resp, err := client.Do(req)
 
 	if err != nil || resp.StatusCode != http.StatusUnauthorized {
-		// either an error occured or authentication isn't required
+		// either an error occurred or authentication isn't required
 		return nil, err
 	}
 
