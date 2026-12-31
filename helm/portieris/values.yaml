@@ -29,6 +29,8 @@ securityContext:
 
 webHooks:
   failurePolicy: Fail
+  # Scope of the webhook rules. Valid values are Namespaced, Cluster, and "*".
+  scope: Namespaced
 
 # Define policySet to install the default policies
 # Possible values: IKS | None
